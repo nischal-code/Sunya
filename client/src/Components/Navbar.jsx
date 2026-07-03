@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { assets } from "../assets/assets";
-import StartProjectBtn from "./StartProjectBtn";
 import { useNavigate } from "react-router-dom";
 import { HiMenu, HiX } from "react-icons/hi";
+import StartProjectBtn from "./StartProjectBtn";
 
 export default function Navbar() {
   const navigate = useNavigate();
@@ -18,6 +18,9 @@ export default function Navbar() {
     { name: "Contact", path: "/contact" },
   ];
 
+  const close =()=>{
+    setMenuOpen(false);
+  }
   const goTo = (path) => {
     navigate(path);
     setMenuOpen(false);
@@ -48,7 +51,7 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <StartProjectBtn content="Start Project" />
+        <StartProjectBtn nav="contact" content="Start Project"  />
       </div>
 
       {/* Mobile Navbar */}
@@ -60,7 +63,6 @@ export default function Navbar() {
           className="cursor-pointer"
           onClick={() => navigate("/")}
         />
-
         <button onClick={() => setMenuOpen(!menuOpen)}>
           {menuOpen ? (
             <HiX size={30} />
@@ -69,7 +71,6 @@ export default function Navbar() {
           )}
         </button>
       </div>
-
       {/* Mobile Menu */}
       {menuOpen && (
         <div className="xl:hidden mt-4 border-t pt-4">
@@ -85,8 +86,8 @@ export default function Navbar() {
             ))}
           </ul>
 
-          <div className="mt-5">
-            <StartProjectBtn content="Start Project" />
+          <div className="mt-5 flex" onClick={close}>
+           <StartProjectBtn nav="contact" content="Start Project" />
           </div>
         </div>
       )}

@@ -50,9 +50,9 @@ export default function Phone({ value, onChange }) {
           />
           <label
             htmlFor="phone-number"
-            className="pointer-events-none absolute left-0 top-0 text-gray-500 transition-all duration-200 peer-focus:-top-6 peer-focus:text-sm peer-focus:text-[#000000] peer-valid:-top-3 peer-valid:text-sm peer-valid:text-[#000000]"
+            className=" cormorant pointer-events-none absolute left-0 top-0 text-gray-500 transition-all duration-200 peer-focus:-top-6 peer-focus:text-sm peer-focus:text-[#000000] peer-valid:-top-3 peer-valid:text-sm peer-valid:text-[#000000]"
           >
-            Phone Number
+            Phone Number*
           </label>
         </div>
       </div>

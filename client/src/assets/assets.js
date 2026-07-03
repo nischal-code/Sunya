@@ -8,7 +8,15 @@ import pass from "./pass.jpg"
 import client1 from "./Client1.jpg"
 import client2 from "./Client2.jpg"
 import client3 from "./Client3.webp"
+import client4 from "./Client4.png"
+import client5 from "./Client5.png"
+import client6 from "./Client6.png"
+import client7 from "./Client7.png"
+import client8 from "./Client8.png"
 import location from "./Map.png"
+import video1 from "./hello.mp4"
+import video2 from "./V1.mp4"
+import video3 from "./V2.mp4"
 
 export const assets = {
     logo,
@@ -244,3 +252,21 @@ export const COUNTRIES = [
   { name: "Zambia", code: "ZM", dial: "+260" },
   { name: "Zimbabwe", code: "ZW", dial: "+263" },
 ];
+
+export const c_List=[
+    client1,
+    client2,
+    client3,
+    client4,
+    client5,
+    client6,
+    client7,
+    client8,
+    clogo4
+]
+
+export const video={
+    video1,
+    video2,
+    video3
+}

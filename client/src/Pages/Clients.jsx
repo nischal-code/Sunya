@@ -1,9 +1,10 @@
 import React from 'react'
+import C_main from '../Components/C_main'
 
 export default function Clients() {
   return (
-    <div>
-      Clients
-    </div>
+    <>
+    <C_main />
+    </>
   )
 }
