@@ -12,7 +12,7 @@ export default function C_main() {
 </div>
     </div>
       <div className='ml-8 mt-8 z-10 '>
-        <p className='text-4xl font-semibold '>Our happy clients</p>
+        <p className='text-4xl font-semibold uppercase'>Our Happy Clients</p>
         <div className="max-w-xl w-full px-4 sm:px-6 lg:px-0">
   <p className="mt-8 text-sm sm:text-base lg:text-lg leading-7 text-gray-600">
     At Zinc, we take great pride in helping our clients achieve their goals and

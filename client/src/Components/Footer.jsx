@@ -38,10 +38,9 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Navigation */}
         <div>
           <h4 className="text-[0.7rem] tracking-[0.18em] uppercase text-[#e07a4a] mb-5">
-            Navigation
+            Quick Link
           </h4>
 
           <ul className="flex flex-col gap-2.5">
@@ -49,9 +48,9 @@ export function Footer() {
               <li key={l}>
                 <button
                   onClick={() => go(l)}
-                  className="text-[0.87rem] text-black/55 hover:text-black hover:cursor-pointer transition"
+                  className="text-[0.87rem] text-black/55 hover:text-black hover:cursor-pointer transition flex justify-center gap-3"
                 >
-                  {l}
+                  <span>•</span><span>{l}</span>
                 </button>
               </li>
             ))}

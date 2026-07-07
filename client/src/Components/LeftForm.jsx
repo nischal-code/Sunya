@@ -12,7 +12,7 @@ export default function LeftForm() {
             <div><p>Creating websites that convert, videos that inspire, and marketing campaigns that drive growth.</p></div>
             <div className='flex'><MainBtn content="Call" /></div>
           </div>
-          <div className='mt-32'><p>Sunyacreatives@gmail.com</p></div>
+          <div className='lg:mt-32 md:absolute md:bottom-5'><p>Sunyacreatives@gmail.com</p></div>
         </div>
   )
 }

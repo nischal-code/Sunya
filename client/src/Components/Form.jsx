@@ -32,7 +32,7 @@ export default function Form() {
 }
 
   return (
-    <div className='relative border border-gray-200 rounded-2xl sm:rounded-3xl shadow-md hover:shadow-xl transition-shadow duration-300 w-[92vw] md:w-[85vw] lg:w-[73.5vw] xl:w-[65vw] max-w-6xl mx-auto mt-8 md:mt-16 px-4 sm:px-6 md:px-8 lg:px-10 pt-6 md:pt-8 lg:pt-10 pb-4 lg:pb-6'>
+    <div className='appear_scale md:appear_clip relative border border-gray-200 rounded-2xl sm:rounded-3xl shadow-md hover:shadow-xl transition-shadow duration-300 w-[92vw] md:w-[85vw] lg:w-[73.5vw] xl:w-[65vw] max-w-6xl mx-auto mt-8 md:mt-16 px-4 sm:px-6 md:px-8 lg:px-10 pt-6 md:pt-8 lg:pt-10 pb-4 lg:pb-6'>
   <div className='grid md:grid-cols-2 gap-6 lg:gap-10'>
         <LeftForm />
 
@@ -91,7 +91,7 @@ export default function Form() {
                 Message*
               </label>
             </div>
-          <button type="submit" className="mt-6 w-full sm:w-auto rounded bg-black px-4 py-2 text-white">
+          <button type="submit" className="mt-5 text-white px-3 bg-[#C48E2A] py-2 flex items-center gap-1.5 rounded-4xl border border-[#C48E2A] hover:text-[#C48E2A] hover:bg-white transition-all hover:cursor-pointer">
             Submit
           </button>
         </form>

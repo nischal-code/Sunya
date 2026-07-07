@@ -24,7 +24,7 @@ export default function ServiceTags({ value, onChange, options = OPTIONS }) {
             aria-pressed={active}
             className={`rounded-lg font-['Montserrat',sans-serif] text-[10px] tracking-[0.18em] uppercase px-1 py-2 cursor-pointer transition-all duration-200 border ${
               active
-                ? "bg-[#000000] text-white border-[#000000]"
+                ? "bg-[#C48E2A] text-white "
                 : "bg-transparent text-[#000000] border-[rgba(0,0,0,0.35)] hover:border-[rgba(0,0,0,0.6)]"
             }`}
           >
