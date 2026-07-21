@@ -1,15 +1,14 @@
 import React from 'react'
 import StartProjectBtn from './StartProjectBtn'
 import Client_list from './Client_list'
+import Head from './Head'
 
 export default function C_main() {
   return (
     <>
     <div className='w-[80%] self-center'>
         <div className=' mt-14 self-center text-center'>
-      <div className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold outlined-text uppercase tracking-widest text-center">
-  Clients
-</div>
+      <Head head="Clients"/>
     </div>
       <div className='ml-8 mt-8 z-10 '>
         <p className='text-4xl font-semibold uppercase'>Our Happy Clients</p>

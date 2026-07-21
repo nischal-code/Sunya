@@ -26,6 +26,10 @@ import service6 from "./serviceLogo5.png"
 import service7 from "./serviceLogo6.png"
 import Case from "./CaseDummy.png"
 import creator from "./creator.jpg"
+import BlogMain from "./Blog_main.png"
+import Blog1 from "./Blog1.png"
+import Blog2 from "./Blog2.png"
+import Blog3 from "./Blog3.png"
 
 export const assets = {
     logo,
@@ -105,7 +109,14 @@ export const cards = [
 export const map = {
     img: location
 }
-
+export const main={
+    BlogMain
+} 
+export const blog =[
+    {img:Blog1,head:"Why Every Modern Brand Needs High-Quality Video Content",desc:"In today's digital world, attention spans are shorter than ever....."},
+    {img:Blog2,head:"Building Fast, Secure, and Scalable Websites for Modern Businesses",desc:"In today's digital world, attention spans are shorter than ever....."},
+    {img:Blog3,head:"Why Every Modern Brand Needs High-Quality Video Content",desc:"In today's digital world, attention spans are shorter than ever....."}
+]
 
 export const COUNTRIES = [
     { name: "Afghanistan", code: "AF", dial: "+93" },
